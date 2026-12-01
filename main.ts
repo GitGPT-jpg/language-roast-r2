@@ -5,7 +5,7 @@
 const fs = require("node:fs");
 const path = require("node:path");
 
-const ENTRY = "JavaScript: the only language where [] + [] is an empty string, [] + {} is an object, and somehow both are your fault."; // 118 chars — gate is 1–160.
+const ENTRY = "JavaScript: the only language where [] + [] is an empty string, [] + {} is an object, and somehow the bug is still your fault."; // 126 chars — gate is 1–160.
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
 fs.mkdirSync(outDir, { recursive: true });
